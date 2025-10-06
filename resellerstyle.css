@@ -1,0 +1,276 @@
+*{box-sizing:border-box;margin:0;padding:0}
+
+body{
+  font-family: ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+  background: #f6f7fb;
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:24px;
+  color:#141517;
+}
+
+/* Shell */
+.reseller_woi_v2-shell{
+  max-width:1200px;
+  width:100%;
+  border-radius:28px;
+  overflow:hidden;
+  position:relative;
+}
+
+/* Panel layout */
+.reseller_woi_v2-panel{
+  display:grid;
+  grid-template-columns: 1.1fr 1.4fr;
+  min-height:72vh;
+}
+
+/* Left IMAGE area */
+.reseller_woi_v2-visual{
+  position:relative;
+  background:#f3d04f;
+  display:flex;
+  align-items:flex-end;
+  justify-content:center;
+  overflow:hidden;
+  border-top-left-radius:28px;
+  border-bottom-left-radius:28px;
+}
+.reseller_woi_v2-visual img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 65%, rgba(0,0,0,0.2) 88%, rgba(0,0,0,0) 100%);
+}
+
+/* Right FORM card */
+.reseller_woi_v2-card{
+  background:#ffffff;
+  border:1px solid #eee;
+  padding:36px 44px;
+  position:relative;
+  border-top-right-radius:28px;
+  display:flex;
+  flex-direction:column;
+  gap:18px;
+}
+
+.reseller_woi_v2-hero{
+  margin-top:8px;
+  text-align:left;
+}
+.reseller_woi_v2-hero h1{
+  font-size:40px;
+  line-height:1.1;
+  color:#141517;
+  font-weight:800;
+  margin-bottom:8px;
+}
+.reseller_woi_v2-hero p{color:#6b7280}
+
+/* Section title */
+.reseller_woi_v2-section{
+  grid-column:1/-1;
+  font-size:14px;
+  font-weight:700;
+  color:#1f2937;
+  background:#f8fafc;
+  border:1px solid #eff2f6;
+  padding:10px 12px;
+  border-radius:12px;
+}
+
+/* Form grid */
+.reseller_woi_v2-form{
+  margin-top:8px;
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  gap:14px 18px;
+}
+.reseller_woi_v2-field{display:flex;flex-direction:column;gap:6px}
+.reseller_woi_v2-full{grid-column:1/-1}
+
+label{font-size:12px;color:#343a40;font-weight:600}
+
+input, select, textarea{
+  height:44px;
+  padding:10px 14px;
+  border:1px solid #d1d5db;
+  border-radius:10px;
+  background:#ffffff;
+  font-size:14px;
+  outline:none;
+  color:#333;
+  width:100%;
+  resize:vertical;
+}
+
+textarea{min-height:88px}
+
+input:focus, select:focus, textarea:focus{
+  border-color:#bcbcbc;
+  box-shadow:0 0 0 3px rgba(0,0,0,0.05);
+}
+
+/* Custom select arrows */
+select {
+  appearance:none;
+  -webkit-appearance:none;
+  -moz-appearance:none;
+  padding-right:36px;
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='%236b7280' d='M1.41 0L6 4.59 10.59 0 12 1.41l-6 6-6-6z'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;
+  background-position: right 12px center;
+  background-size:12px;
+  cursor:pointer;
+}
+
+/* Small help text */
+.reseller_woi_v2-help{
+  margin-top:6px;
+  color:#6b7280;
+  font-size:12px;
+}
+
+/* Phone combo */
+.reseller_woi_v2-phone-input {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width:100%;
+}
+
+.reseller_woi_v2-phone-input select {
+  height: 44px;
+  padding: 0 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  background: #fff;
+  font-size: 14px;
+  cursor: pointer;
+  appearance: none;
+  width: 110px;
+  flex: 0 0 auto;
+}
+
+.reseller_woi_v2-phone-input input {
+  flex: 1;
+  height: 44px;
+  padding: 0 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  background: #fff;
+  font-size: 14px;
+  outline: none;
+  width: 100%;
+}
+
+.reseller_woi_v2-phone-input select:focus,
+.reseller_woi_v2-phone-input input:focus {
+  border-color: #bcbcbc;
+  box-shadow:0 0 0 3px rgba(0,0,0,0.05);
+}
+
+/* Checkbox row */
+.reseller_woi_v2-checks{
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+  color:#3b3b3b;
+  font-size:13px;
+}
+.reseller_woi_v2-checks label{display:flex;align-items:center;gap:10px;font-weight:500}
+.reseller_woi_v2-checks input{width:auto;height:auto}
+.reseller_woi_v2-checks a{color:#6b46ff;text-decoration:none}
+
+/* Submit */
+.reseller_woi_v2-submit{
+  display:flex;
+  justify-content:center;
+}
+.reseller_woi_v2-btn{
+  width:100%;
+  height:48px;
+  border:none;
+  border-radius:999px;
+  background:linear-gradient(90deg,#8b5cf6 0%, #a855f7 50%, #ec4899 100%);
+  color:#ffffff;
+  font-weight:800;
+  cursor:pointer;
+  transition:transform .04s ease, box-shadow .2s ease;
+  box-shadow:0 8px 20px rgba(139,92,246,0.25);
+}
+.reseller_woi_v2-btn:active{transform:translateY(1px)}
+
+/* Sign in */
+.reseller_woi_v2-signin{
+  grid-column:1/-1;
+  text-align:center;
+  margin-top: 6px;
+  color:#6b7280;
+}
+.reseller_woi_v2-signin a{color:#6b46ff;text-decoration:none}
+
+/* Responsive */
+@media (max-width: 980px){
+  .reseller_woi_v2-panel{grid-template-columns:1fr}
+  .reseller_woi_v2-visual{height:240px;border-radius:20px 20px 0 0}
+  .reseller_woi_v2-card{
+    border-radius: 28px;
+    border-top-left-radius:28px;
+    border-bottom-left-radius:28px;
+  }
+  .reseller_woi_v2-hero h1{font-size:32px}
+}
+
+@media (max-width: 640px){
+  .reseller_woi_v2-card{padding:28px 20px}
+  .reseller_woi_v2-hero h1{font-size:28px}
+  .reseller_woi_v2-form{grid-template-columns:1fr}
+}
+
+
+/* File input wrapper */
+.reseller_woi_v2-file-input {
+  position: relative;
+  display: inline-block;
+  width: 100%;
+  height: 44px;
+  border: 1px solid #c7c7c7;
+  border-radius: 10px;
+  background: #f9fafb;
+  cursor: pointer;
+  overflow: hidden;
+  transition: background 0.25s ease, border-color 0.25s ease;
+}
+
+.reseller_woi_v2-file-input:hover {
+  background: #f3f4f6;
+ }
+
+/* Hide default input */
+.reseller_woi_v2-file-input input[type="file"] {
+  position: absolute;
+  left: 0;
+  top: 0;
+  opacity: 0;
+  cursor: pointer;
+  height: 100%;
+  width: 100%;
+}
+
+/* Custom visible label */
+.reseller_woi_v2-file-label {
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 14px;
+  font-weight: 600;
+   pointer-events: none;
+  transition: color 0.2s ease;
+}
+
+ 
